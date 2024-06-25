@@ -1,0 +1,6 @@
+# Background
+Work started in 1984 ....
+
+# Status
+now learning Python and gradually creating interactive visualisations ....
+
